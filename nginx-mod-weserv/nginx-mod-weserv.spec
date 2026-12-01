@@ -1,5 +1,5 @@
 Name:           nginx-mod-weserv
-Version:        5.1.2
+Version:        5.1.3
 Release:        1%{?dist}
 Summary:        Nginx weserv module
 
@@ -77,6 +77,9 @@ echo 'load_module "%{nginx_moddir}/ngx_weserv_module.so";' \
 
 
 %changelog
+* Tue Dec  1 2026 Kleis Auke Wolthuizen <info@kleisauke.nl> - 5.1.3-1
+- Update to 5.1.3
+
 * Sun Nov  1 2026 Kleis Auke Wolthuizen <info@kleisauke.nl> - 5.1.2-1
 - Update to 5.1.2
 
