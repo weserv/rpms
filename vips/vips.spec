@@ -10,7 +10,7 @@
 %global vips_version_base 8.19
 %global vips_version %{vips_version_base}.0
 %global vips_soname_major 42
-%global vips_prever rc3
+#global vips_prever rc3
 %global vips_tagver %{vips_version}%{?vips_prever:-%{vips_prever}}
 
 %bcond_without             doc
@@ -338,6 +338,9 @@ export CXXFLAGS="%{optflags} -ftree-vectorize"
 
 
 %changelog
+* Tue Dec  1 2026 Kleis Auke Wolthuizen <info@kleisauke.nl> - 1:8.19.0-1
+- Update to 8.19.0
+
 * Thu Nov 26 2026 Kleis Auke Wolthuizen <info@kleisauke.nl> - 1:8.19.0~rc3-1
 - Update to 8.19.0-rc3
 - Drop support for ImageMagick version 6
